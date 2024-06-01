@@ -10,6 +10,7 @@ ip|aomemsc.giize.com|服务器IP地址
 port|25565|服务器端口
 java|null|获取基岩服信息
 get_favicon|true|获取服务器图标
+get_nodeip|true|获取节点IP
 
 ### 返回参数 ###
 
